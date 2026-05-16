@@ -1,0 +1,19 @@
+{
+  "name": "yjs-migration-to-hocuspocus",
+  "version": "1.0.0",
+  "description": "Migration tool from y-websocket-service to yjs-hocuspocus",
+  "type": "module",
+  "scripts": {
+    "migrate": "node migrate.js",
+    "migrate:dry": "node migrate.js --dry-run"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.10.0",
+    "commander": "^11.1.0",
+    "y-leveldb": "^0.1.2",
+    "yjs": "^13.6.10"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0"
+  }
+}
